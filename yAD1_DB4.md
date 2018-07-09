@@ -5,7 +5,7 @@ Walk through of yAD1DB4 analysis.
   * yAD1DB4_GFP_high
   * yAD1DB4_GFP_low
 
-**Build a reference fasta file for the alignment**
+**Build a reference fasta file for the alignment (if needed)**
   * The reference fasta is based on `20180627_byORFeome_DB_AA.xlsx` and `20180627_byORFeome_AD.xlsx`
   * Required col: "Locus, Group, DnTag_Sequence, UpTag_Sequence"
   * Link to reference (on guru):
