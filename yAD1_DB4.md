@@ -8,7 +8,7 @@ Walk through of yAD1DB4 analysis.
 **Build a reference fasta file for the alignment (if needed)**
   * The reference fasta is based on `20180627_byORFeome_DB_AA.xlsx` and `20180627_byORFeome_AD.xlsx`
   * Required col: "Locus, Group, DnTag_Sequence, UpTag_Sequence"
-  * Link to reference (on guru):
+  * Link to reference (on guru): /home/rothlab/rli/02_dev/08_bfg_y2h/ref/
 
 **Align the fastq file to reference fasta (bowtie2)**
 
