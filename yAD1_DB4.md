@@ -16,3 +16,6 @@ Walk through of yAD1DB4 analysis.
   * `/home/rothlab/rli/02_dev/08_bfg_y2h/ds_prs_rrs_output` (PRS/RRS)
 
 **From the `.sam` file, count barcodes**
+  * We need to specify number of barcodes in AD and DB: in this case, we have a dn tag matrix () and a up tag matrix ()
+  * Count each pair of dn-dn and up-up in the sam file (R1 and R2)
+  * 
