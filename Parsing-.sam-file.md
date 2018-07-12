@@ -15,7 +15,7 @@ Sample read:
 'NS500310:165:H7T5HBGX3:1:11101:26156:1042', '0', '1487dn', '1', '255', '63M13S', '*', '0', '0', 'CTCCANGGTTAGGCAGATGCCAATACGAAGAAATTGACACGAAACAATCGCACTATCCCGCTGATAACTTCGTATA', 'A/AAA#/AEEAEEEEEA/E/AE//E//A//EEEEEEE<<A//EAE/E<E/EEEEE/AAEEAEEEE/AAAEEE6EEE', 'AS:i:118', 'XN:i:0', 'XM:i:2', 'XO:i:0', 'XG:i:0', 'NM:i:2', 'MD:Z:5G16T40', 'YT:Z:UU'
 ```
 
-`MAPQ` score
+**`MAPQ` score**
 
 log10 of (1 - probability of correctly mapping some random read) * -10
 
