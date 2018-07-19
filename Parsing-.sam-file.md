@@ -1,6 +1,6 @@
 Description for `parse_sam.py`
 
-Sample header:
+Sample header: run with `--no-sq` to not include the `@SQ`
 
 ```
 @HD	VN:1.0	SO:unsorted
