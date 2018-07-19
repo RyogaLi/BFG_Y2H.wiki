@@ -53,4 +53,5 @@ Like many Unix tools, SAMTools is able to read directly from a stream i.e. stdou
 **Simple stats using SAMTools flagstat**
 
 The flagstat command provides simple statistics on a BAM file. Here I downloaded a BAM file from the 1000 genome project: ftp://ftp.1000genomes.ebi.ac.uk/vol1/ftp/data/NA06984/alignment/NA06984.chrom20.ILLUMINA.bwa.CEU.low_coverage.20111114.bam
+
 `samtools flagstat NA06984.chrom20.ILLUMINA.bwa.CEU.low_coverage.20111114.bam`
