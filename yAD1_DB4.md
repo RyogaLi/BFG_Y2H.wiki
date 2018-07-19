@@ -11,7 +11,8 @@ Walk through of yAD1DB4 analysis.
   * Link to reference (on guru): `/home/rothlab/rli/02_dev/08_bfg_y2h/ref/`
 
 **Align the fastq file to reference fasta (bowtie2)**
-  * Command `./sge.sh /home/rothlab/rli/01_ngsdata/180709_merged_yAD1DB4/ /home/rothlab/rli/02_dev/08_bfg_y2h/test_output/`
+  * Command 
+```./sge.sh /home/rothlab/rli/01_ngsdata/180709_merged_yAD1DB4/ /home/rothlab/rli/02_dev/08_bfg_y2h/test_output/```
   * Alignment results (sam files) are on GURU: 
   * `/home/rothlab/rli/02_dev/08_bfg_y2h/test_output` (yAD1DB4 - aligned to fasta file that contains all the reads)
   * `/home/rothlab/rli/02_dev/08_bfg_y2h/ds_prs_rrs_output` (PRS/RRS)
