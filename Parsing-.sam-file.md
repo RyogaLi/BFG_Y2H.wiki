@@ -15,6 +15,18 @@ Sample read:
 'NS500310:165:H7T5HBGX3:1:11101:26156:1042', '0', '1487dn', '1', '255', '63M13S', '*', '0', '0', 'CTCCANGGTTAGGCAGATGCCAATACGAAGAAATTGACACGAAACAATCGCACTATCCCGCTGATAACTTCGTATA', 'A/AAA#/AEEAEEEEEA/E/AE//E//A//EEEEEEE<<A//EAE/E<E/EEEEE/AAEEAEEEE/AAAEEE6EEE', 'AS:i:118', 'XN:i:0', 'XM:i:2', 'XO:i:0', 'XG:i:0', 'NM:i:2', 'MD:Z:5G16T40', 'YT:Z:UU'
 ```
 
+Useful flags:
+```
+1 The read is one of a pair
+2 The alignment is one end of a proper paired-end alignment
+4 The read has no reported alignments
+8 The read is one of a pair and has no reported alignments
+16 The alignment is to the reverse reference strand
+32 The other mate in the paired-end alignment is aligned to the reverse reference strand
+64 The read is mate 1 in a pair
+128 The read is mate 2 in a pair
+```
+
 **`MAPQ` score**
 
 log10 of (1 - probability of correctly mapping some random read) * -10
