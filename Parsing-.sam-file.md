@@ -47,5 +47,5 @@ Like many Unix tools, SAMTools is able to read directly from a stream i.e. stdou
 **Filtering out unmapped reads in BAM files**
 
 `samtools view -h -F 4 blah.bam > blah_only_mapped.sam`
-OR
+
 `samtools view -h -F 4 -b blah.bam > blah_only_mapped.bam`
