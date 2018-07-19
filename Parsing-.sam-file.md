@@ -36,9 +36,16 @@ log10 of (1 - probability of correctly mapping some random read) * -10
 ### SAMTOOLS ###
 
 **Converting SAM directly to a sorted BAM file**
+
 Like many Unix tools, SAMTools is able to read directly from a stream i.e. stdout.
 `samtools view -bS file.sam | samtools sort - file_sorted`
 
 **Creating a BAM index file**
+
 `samtools index test_sorted.bam test_sorted.bai`
 
+**Filtering out unmapped reads in BAM files**
+
+`samtools view -h -F 4 blah.bam > blah_only_mapped.sam`
+OR
+`samtools view -h -F 4 -b blah.bam > blah_only_mapped.bam`
