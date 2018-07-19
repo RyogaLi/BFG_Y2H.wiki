@@ -33,11 +33,13 @@ log10 of (1 - probability of correctly mapping some random read) * -10
 
 > MAPQ: MAPping Quality. It equals −10 log10 Pr{mapping position is wrong}, rounded to the nearest integer. A value 255 indicates that the mapping quality is not available.
 
+
 ### SAMTOOLS ###
 
 **Converting SAM directly to a sorted BAM file**
 
 Like many Unix tools, SAMTools is able to read directly from a stream i.e. stdout.
+
 `samtools view -bS file.sam | samtools sort - file_sorted`
 
 **Creating a BAM index file**
