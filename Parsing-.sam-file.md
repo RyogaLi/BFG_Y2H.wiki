@@ -66,7 +66,7 @@ The flagstat command provides simple statistics on a BAM file. Here I downloaded
     `samtools view -bS yAD1DB4_GFP_high_R1_AD_BC.sam > yAD1DB4_GFP_high_R1_AD_BC.bam`
 2. Sort the bam file
 
-    `samtools sort yAD1DB4_GFP_high_R1_AD_BC.bam yAD1DB4_GFP_high_R1_AD_BC_sorted`
+    `samtools sort yAD1DB4_GFP_high_R1_AD_BC.bam`
 3. Get stats
 
     `samtools flagstat yAD1DB4_GFP_high_R1_AD_BC_sorted.bam`
