@@ -33,6 +33,7 @@ log10 of (1 - probability of correctly mapping some random read) * -10
 
 > MAPQ: MAPping Quality. It equals −10 log10 Pr{mapping position is wrong}, rounded to the nearest integer. A value 255 indicates that the mapping quality is not available.
 
+---
 
 ### SAMTOOLS ###
 
@@ -58,8 +59,9 @@ The flagstat command provides simple statistics on a BAM file. Here I downloaded
 
 `samtools flagstat NA06984.chrom20.ILLUMINA.bwa.CEU.low_coverage.20111114.bam`
 
+---
 
-#### Application to our sam files (with examples) ####
+### Application to our sam files (with examples) - `samtools 1.4.1` ###
 
 1. For each sam file, we first convert it to a sorted BAM file: 
 
