@@ -62,11 +62,16 @@ The flagstat command provides simple statistics on a BAM file. Here I downloaded
 #### Application to our sam files (with examples) ####
 
 1. For each sam file, we first convert it to a sorted BAM file: 
+
     `samtools view -bS yAD1DB4_GFP_high_R1_AD_BC.sam > yAD1DB4_GFP_high_R1_AD_BC.bam`
 2. Sort the bam file
+
     `samtools sort yAD1DB4_GFP_high_R1_AD_BC.bam yAD1DB4_GFP_high_R1_AD_BC_sorted`
 3. Get stats
+
     `samtools flagstat yAD1DB4_GFP_high_R1_AD_BC_sorted.bam`
 4. Filter out unmapped reads, get stats
+
     `samtools view -h -F 4 -b yAD1DB4_GFP_high_R1_AD_BC_sorted.bam > yAD1DB4_GFP_high_R1_AD_BC_sorted_filtered.bam`
+
     `samtools flagstat yAD1DB4_GFP_high_R1_AD_BC_sorted_filtered.bam`
