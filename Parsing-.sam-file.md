@@ -57,3 +57,16 @@ Like many Unix tools, SAMTools is able to read directly from a stream i.e. stdou
 The flagstat command provides simple statistics on a BAM file. Here I downloaded a BAM file from the 1000 genome project: ftp://ftp.1000genomes.ebi.ac.uk/vol1/ftp/data/NA06984/alignment/NA06984.chrom20.ILLUMINA.bwa.CEU.low_coverage.20111114.bam
 
 `samtools flagstat NA06984.chrom20.ILLUMINA.bwa.CEU.low_coverage.20111114.bam`
+
+
+#### Application to our sam files (with examples) ####
+
+1. For each sam file, we first convert it to a sorted BAM file: 
+    `samtools view -bS yAD1DB4_GFP_high_R1_AD_BC.sam > yAD1DB4_GFP_high_R1_AD_BC.bam`
+2. Sort the bam file
+    `samtools sort yAD1DB4_GFP_high_R1_AD_BC.bam yAD1DB4_GFP_high_R1_AD_BC_sorted`
+3. Get stats
+    `samtools flagstat yAD1DB4_GFP_high_R1_AD_BC_sorted.bam`
+4. Filter out unmapped reads, get stats
+    `samtools view -h -F 4 -b yAD1DB4_GFP_high_R1_AD_BC_sorted.bam > yAD1DB4_GFP_high_R1_AD_BC_sorted_filtered.bam`
+    `samtools flagstat yAD1DB4_GFP_high_R1_AD_BC_sorted_filtered.bam`
