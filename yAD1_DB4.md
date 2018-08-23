@@ -24,4 +24,4 @@ Walk through of yAD1DB4 analysis.
   * Up and dn tag correlation of each sample
 
 **Calculate frequency for each pair**
-  * Based on the paper, C_ij
+  * Based on the paper, $C_ij$
