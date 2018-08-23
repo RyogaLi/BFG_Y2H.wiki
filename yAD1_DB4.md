@@ -21,5 +21,7 @@ Walk through of yAD1DB4 analysis.
   * Count each pair of dn-dn and up-up in the sam file (R1 and R2)
   
   **Stats**
-  * Number of reads before and after filtering
   * Up and dn tag correlation of each sample
+
+**Calculate frequency for each pair**
+  * Based on the paper, C_ij
