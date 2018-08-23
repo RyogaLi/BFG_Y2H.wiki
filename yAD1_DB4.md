@@ -23,6 +23,5 @@ Walk through of yAD1DB4 analysis.
   **Stats**
   * Up and dn tag correlation of each sample
 
-**Calculate frequency for each pair**
-
-$$ \sum_{\forall i}{x_i^{2}} $$
+**Calculate scores**
+  * [Detail math](https://docs.google.com/document/d/13O2FvB5GukAwVMqmAu72o3Ep_F11GKx3I9pYEYrlX9k/edit?usp=sharing)
