@@ -24,6 +24,5 @@ Walk through of yAD1DB4 analysis.
   * Up and dn tag correlation of each sample
 
 **Calculate frequency for each pair**
-\begin{equation}
-\sum_{\forall i}{x_i^{2}}
-\end{equation}
+
+$$ \sum_{\forall i}{x_i^{2}} $$
